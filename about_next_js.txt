@@ -1,0 +1,13 @@
+app：appフォルダ
+node_modules：インストールされたパッケージが保存されている
+public：静的ファイルの置き場所（画像など）
+.gitgnore：コードを管理するGitで使われるファイル
+jsconfig.json：reactコンポーネントのimportのバスを相対パスから絶対パスに変える
+    相対パス：
+    import Button from "../components/buutton"
+    絶対パス：
+    import Button from "@/button"
+next.config.mjs：アプリ全体の設定をするファイル（フロントエンド開発の最後で用いる）
+package-lock.json：実際にインストールされたパッケージ情報
+packeage.json：操作コマンドやインストールされているパッケージの情報
+READEME：creat-next-appの概要、起動方法について
