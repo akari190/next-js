@@ -11,3 +11,5 @@ next.config.mjs：アプリ全体の設定をするファイル（フロント�
 package-lock.json：実際にインストールされたパッケージ情報
 packeage.json：操作コマンドやインストールされているパッケージの情報
 READEME：creat-next-appの概要、起動方法について
+
+favicon:ブラウザのタブに表示される小さい画像

@@ -5,8 +5,9 @@ import { jwtVerify } from "jose" //トークンを判定
 export async function middleware(request){
     //console.log("ミドルウェア")
     //LocalStorageからトークンを取得し、HTTPheaderに格納し、requestとしてばっっくエンドに送信
-    //const token = await request.headers.get("authorization") ?.split(" ")[1] //authorizationヘッダーからトークンを取得する
-    const token = "eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6ImR1bW15QGdtYWlsLmNvbSIsImV4cCI6MTc2NDY1MDM5OH0.sVDLTU5-bXU4iW5l_yQUwz4PXdfUUFKaq-eruPohRxQ"
+    const token = await request.headers.get("authorization") ?.split(" ")[1] //フロントエンドから送られたリクエストのauthorizationヘッダーからトークンを取得する
+    //const token = "eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6ImZpcnN0X3JlZ2lzdEBnbWFpbC5jb20iLCJleHAiOjE3NjUzNDA4MzZ9.v9mmHsUwsUhUsTRL69-_mDSltO34iVG107IWWhk6-aw"
+    //await  request
     if(!token){
         return NextResponse.json({message:"トークンがありません"})
     }

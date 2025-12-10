@@ -1,5 +1,4 @@
 import mongoose from "mongoose"
-import { type } from "os"
 const Schema =mongoose.Schema
 
 //new Schema内で保存したいデータの形と種類を定義
@@ -9,7 +8,7 @@ const ItemSchema = new Schema({
     title:String,
     image:String,
     price:String,
-    descritption:String,
+    description:String,
     email:String,
 })
 

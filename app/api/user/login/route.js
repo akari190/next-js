@@ -28,7 +28,7 @@ export async function POST(request){
                                         .setProtectedHeader({alg:"HS256"})   //アルゴリズムとしてHS256を指定
                                         .setExpirationTime("1d")              //有効期限：１D
                                         .sign(secretKey)
-                console.log(token)
+                                        
                 return NextResponse.json({message:"ログイン成功",token:token})
             }else{
                 //パスワードが不一致の場合の処理
